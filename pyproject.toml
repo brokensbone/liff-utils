@@ -8,14 +8,14 @@ dependencies = [
     "beautifulsoup4==4.15.0",
     "lxml==6.2.1",
     "ortools==9.15.6755",
-    "pypdf[fonts]==7.2.0",
+    "pypdf[fonts]==7.4.2",
     "requests==2.34.2",
 ]
 
 [dependency-groups]
 dev = [
     "pytest==9.2.0",
-    "ruff==0.17.6",
+    "ruff==0.17.8",
 ]
 
 [tool.pytest.ini_options]
